@@ -8,6 +8,16 @@
 * {
     color: var(--fontColor);
 }
+.admin-welcome {
+    color: white !important;
+}
+
+.admin-welcome {
+    color: white !important;
+    font-family: 'Montserrat', sans-serif;
+    padding: 14px 16px;
+}
+
 
 body {
     background: var(--bg);
